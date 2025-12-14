@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لعبة الكلمات العربية</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>لعبة الكلمات الثلاثية</h1>
+        <p>اكتب كلمة من ثلاثة أحرف واضغط على "تحقق"</p>
+
+        <div class="score-container">
+            النقاط: <span id="score">0</span>
+        </div>
+
+        <div class="input-area">
+            <input type="text" id="wordInput" maxlength="3" placeholder="ادخل الكلمة هنا..." autocomplete="off">
+        </div>
+
+        <div class="buttons">
+            <button id="checkBtn">تحقق</button>
+            <button id="newWordBtn">كلمة جديدة</button>
+        </div>
+
+        <div id="resultMessage"></div>
+        <div id="encouragementMessage"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

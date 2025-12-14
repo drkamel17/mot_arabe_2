@@ -1,0 +1,131 @@
+/* style.css */
+
+/* إعدادات عامة */
+body {
+    font-family: 'Cairo', sans-serif;
+    background-color: #f0f8ff; /* أزرق سماوي فاتح */
+    color: #333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* الحاوية الرئيسية */
+.container {
+    background-color: #ffffff;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+    text-align: center;
+    width: 90%;
+    max-width: 450px;
+}
+
+h1 {
+    color: #0056b3; /* أزرق داكن */
+    margin-bottom: 10px;
+}
+
+p {
+    color: #555;
+    margin-bottom: 25px;
+}
+
+/* حاوية النقاط */
+.score-container {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #d9534f; /* أحمر */
+    margin-bottom: 20px;
+    background-color: #fff3cd; /* أصفر فاتح */
+    padding: 8px 15px;
+    border-radius: 10px;
+    display: inline-block;
+}
+
+#score {
+    color: #c9302c; /* أحمر أغمق */
+}
+
+/* منطقة الإدخال */
+#wordInput {
+    width: 80%;
+    padding: 15px;
+    font-size: 1.5rem;
+    text-align: center;
+    border: 2px solid #ccc;
+    border-radius: 10px;
+    transition: border-color 0.3s;
+}
+
+#wordInput:focus {
+    outline: none;
+    border-color: #007bff; /* أزرق */
+}
+
+/* الأزرار */
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+}
+
+button {
+    padding: 15px 30px;
+    font-size: 1.2rem;
+    font-family: 'Cairo', sans-serif;
+    font-weight: 700;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: transform 0.2s, background-color 0.3s;
+    color: white;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+#checkBtn {
+    background-color: #28a745; /* أخضر */
+}
+
+#checkBtn:hover {
+    background-color: #218838;
+}
+
+#newWordBtn {
+    background-color: #007bff; /* أزرق */
+}
+
+#newWordBtn:hover {
+    background-color: #0056b3;
+}
+
+
+/* رسائل الحالة */
+#resultMessage, #encouragementMessage {
+    margin-top: 25px;
+    font-size: 1.5rem;
+    font-weight: bold;
+    min-height: 40px;
+}
+
+/* للمساعدة في الحفاظ على التخطيط ثابتًا */
+#encouragementMessage{
+    color: #ff9800; /* برتقالي */
+}
+
+/* الأصناف التي يتم إضافتها بواسطة JavaScript */
+.correct {
+    color: #28a745; /* أخضر */
+}
+
+.incorrect {
+    color: #dc3545; /* أحمر */
+}
